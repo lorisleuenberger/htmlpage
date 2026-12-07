@@ -146,6 +146,7 @@ section {
 
 .content {
     padding-left: 100px;
+    padding-right: 100px;
     padding-bottom: 40px;
 }
 
@@ -220,16 +221,35 @@ section {
 
 #section4 { background: #e5e1d1; }
 
-.flyer-flex {
-    display: flex;
-    justify-content: space-between;
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
 }
 
+.image-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .image-gallery {
+        grid-template-columns: 1fr;
+    }
+}
 
 #section5 { 
     background: #5e5c22;
     min-height: 50vh;
+}
 
+@media (max-width: 700px) {
+    .impressum {
+        padding-right: 20px;
+    }
 }
 
 nav {
