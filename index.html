@@ -1,18 +1,162 @@
 <!DOCTYPE html>
-<html lang="de">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title></title>
-        <link href="style.css" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <h1>Hello World</h1>
-        </header>
-        <main>
-            <p>Text</p>
-        </main>
-    </body>
-    <script src="script.js"></script>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>Critical Mass Bern</title>
+    <link rel="icon" type="image/svg+xml" href="images/logo_schwarz_ohne_text.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+     <nav>
+        <img class="logo" src="images/logo_beige.svg" alt="">
+        <ul>
+            <li><a href="#section2">Über</a></li>
+            <li><a href="#section3">Q&A</a></li>
+            <li><a href="#section4">Material</a></li>
+            <li><a href="#section5">Impressum</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="section1">
+            <div class="headline-flex">
+                <h1>Jeden letzten Freitag<br> vom Monat</h1>
+                <h2><span class="highlight">Next:<br></span> 
+                <span class="highlight">25. Dezember 2026</span> </h2>
+            </div>
+            
+            
+            <div class="slideshow">
+                <div class="slide-track">
+                    <div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div>
+                    <div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div>
+                    <div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div>
+                    <div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div>
+                    <div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div>
+
+                    <!-- Duplicate slides for infinite loop -->
+                    <div class="slide"><div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div></div>
+                    <div class="slide"><div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div></div>
+                    <div class="slide"><div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div></div>
+                    <div class="slide"><div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div></div>
+                    <div class="slide"><div class="slide"><img class="velo" src="images/velo_gruen.svg" alt=""></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section2">
+            <div class="about">
+                <h3><span class="highlight-red">Was ist die Critical Mass?</span></h3>
+                <p style="padding-top:50px; padding-bottom: 30px;">Die Critical Mass ist eine weltweite Bewegung für mehr Platz und Sichtbarkeit für das Velo im Strassenverkehr. Einmal im Monat treffen wir uns in Bern, um gemeinsam und friedlich mit dem Velo durch die Stadt zu fahren. Keine Organisation, keine Demo – einfach viele Menschen auf Velos, die zusammen die Strassen erobern.<br><br>
+                
+                Die Critical Mass hat keine Organisator*innen. Wir alle tragen gemeinsam dazu bei, dass die Ausfahrt sicher, friedlich und für alle ein gutes Erlebnis wird.</p>
+                <h3 style="padding: 20px 0;">Spielregeln für eine entspannte Fahrt</h3>
+                <h4>Zusammenbleiben</h4> 
+                <p>Wir fahren als geschlossener Verband. Wenn der erste Teil bei Grün über eine Kreuzung fährt, fährt der Rest geschlossen hinterher, damit die Gruppe nicht auseinandergerissen wird.</p>
+                <h4>Freundlich bleiben</h4>
+                <p>Wir begegnen Autofahrenden, Fussgänger*innen und der Polizei mit einem Lächeln. Bei Konflikten lassen wir uns nicht provozieren – Deeskalation geht vor.</p>
+                <h4>Platz machen für Blaulicht</h4>
+                <p>Rettungswagen, Feuerwehr und Polizei im Einsatz haben immer sofort freie Fahrt.</p>
+                <h4>Aufeinander achten</h4>
+                <p>Wir nehmen Rücksicht auf andere Teilnehmende, besonders auf Kinder, ältere Menschen und langsamere Velos. Wir machen kein Rennen.</p>
+                <h4>Rechts abbiegen & Gegenverkehr freihalten</h4>
+                <p>Wir bleiben auf unserer Strassenseite und halten die Gegenfahrbahn sowie Tramschienen frei, wann immer es möglich ist.</p>
+                <h4>Kein Littering</h4>
+                <p>Nimm deinen Abfall wieder mit nach Hause – wir hinterlassen die Stadt so sauber, wie wir sie vorgefunden haben.</p>
+            
+            
+            </div>
+        </section>
+
+        <section id="section3">
+            <div class="content">
+                <h1><span class="highlight-red">Fragen und</span><br><span class="highlight-red">Antworten</span></h1>
+            </div>
+
+            <div class="container-card">
+                <div class="column">
+                    <div class="card">
+                        <h3>Wann?</h3>
+                        <p>
+                            Jeden letzten Freitag im Monat, Besammlung ab 18:45 Uhr (Abfahrt ist meistens gegen 19:00 Uhr, sobald genug Leute da sind).
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Wo?</h3>
+                        <p>
+                            Helvetiaplatz, Bern
+                        </p>
+                    </div>
+                </div>
+
+                <div class="column">
+                    <div class="card">
+                        <h3>Route & Ziel</h3>
+                        <p>
+                            Gibt es nicht! Die Route entsteht spontan während der Fahrt – wer vorne fährt, bestimmt die Richtung. Wir sind meistens rund 1,5 bis 2 Stunden gemütlich durch verschiedene Berner Quartiere unterwegs.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Anmeldung & Kosten</h3>
+                        <p>
+                            Keine Anmeldung nötig, komplett kostenlos. Einfach mit dem Velo vorbeikommen und mitrollen!
+                        </p>
+                    </div>
+                </div>
+
+                
+                
+
+            </div>
+            
+        </section>
+
+        <section id="section4">
+            <div class="content">
+                <h1><span class="highlight-red">Willst du andere bewegen mitzumachen?</span><br><span class="highlight-red">Druck unsere Flyer, so viel du willst</span></h1>
+            </div>
+
+            <div class="container-flyer">
+
+                <div class="content flyer-flex">
+                    <div>
+                        flyer 1
+                    </div>
+                    <div>
+                        flyer 2
+                    </div>
+                    <div>
+                        flyer 3
+                    </div>
+                </div>
+            </div>
+                
+            
+        </section>
+
+        <section id="section5">
+            <div class="content">
+                <h1>Impressum</h1>
+                <div class="about">
+                    <p style="padding-top:30px">Diese Webseite entstand im Rahmen eines Schulprojekts.<br>
+                Im Rahmen dieses Projekts haben wir uns mit der Critical Mass und ihrer öffentlichen Wahrnehmung auseinandergesetzt. Im Zentrum unserer Arbeit stand die Konzeption und Gestaltung einer Website, welche die Bewegung vorstellt, über ihre Aktivitäten informiert und Interessierten einen einfachen Zugang zu relevanten Informationen bietet.
+                Mit der Website möchten wir die Idee und die Werte der Critical Mass verständlich vermitteln, bestehende Teilnehmende informieren und neue Interessierte dazu ermutigen, sich mit der Bewegung auseinanderzusetzen. </p>
+            
+                </div>
+            </div>
+            
+        </section>
+    </main>
+    
+</body>
 </html>
+
+   
+
